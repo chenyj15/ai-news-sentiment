@@ -7,8 +7,7 @@ takes 199,742 scraped web pages that mention AI (2022 to mid-2026), turns them i
 corpus of articles, and compares sentiment models against a hand-labelled test set before
 using any of them.
 
-> Work in progress. The data stages and the labelled sample are done; the model comparison
-> and trend analysis come next.
+> **Model comparison complete.** The few-shot Qwen 2.5 7B model was selected on the development set and achieved **0.792 macro-F1** on 186 held-out test articles (95% CI 0.732–0.847). See the [evaluation report](docs/results/SENTIMENT.md).
 
 ## Why the data needs work first
 
@@ -38,8 +37,7 @@ Journalists Log In Sign Up Data Privacy Send a Release …".
    negative-event word, so the rare class is represented), split into 100 dev and 200 test
    before labelling. Each gets a tone label and a check that the extracted lead is the real
    opening. A second sheet checks 50 leads built the old way.
-4. **Models** (next): the original fine-tuned DistilBERT, FinBERT, a general sentiment model
-   and a local LLM, compared on the test set with confidence intervals.
+4. **Model evaluation.** Compare six sentiment configurations against human labels. Use the development set to select a model and the held-out test set to report performance with confidence intervals.
 
 ## Run it
 

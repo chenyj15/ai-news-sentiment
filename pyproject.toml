@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-news-sentiment"
+version = "0.1.0"
+description = "Measuring tone in 200K AI news articles: boilerplate removal, de-duplication, and sentiment models validated against labelled data."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "xxhash>=3.4",
+    "openpyxl>=3.1",
+    "pyyaml>=6",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+# Heavy model stack, only needed for the sentiment and topic stages.
+models = [
+    "torch>=2.2",
+    "transformers>=4.46",
+    "datasets>=2.20",
+    "accelerate>=0.33",
+]
+# Topic modelling, later stage; kept separate because hdbscan can be slow to install.
+topics = [
+    "sentence-transformers>=3.0",
+    "bertopic>=0.16",
+    "scikit-learn>=1.4",
+]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+ainews = "ainews.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,301 @@
+item_id,doc_id,stratum,split,source_type,text_hash,label,lead_ok,note
+S001,dece46fa406129d7,random,dev,news,15d6f1457d2419b4,positive,yes,
+S002,b3d50c7cf91ce4cf,random,dev,news,2872d066cfd2b092,neutral,yes,标题暗示微软利好，但导语只是场景铺垫，倾向不明
+S003,de1cef3315485bc2,random,dev,news,21140e5ff06decab,positive,yes,
+S004,8a5e129fcbfdfadd,random,dev,news,85ca2d5661593ce5,neutral,yes,
+S005,906ff1cff7295cb7,random,dev,news,ee8b6bbd186d8af9,positive,yes,
+S006,0933ef4e4d4be1cd,random,dev,news,469dd1c8e6abafde,neutral,yes,展会参展公告，标题有宣传语气但导语主要是日程信息
+S007,64d04193f53ad477,random,dev,news,03c77ad9630ef961,positive,yes,开头带聚合站的日期/来源等元信息，后面是正文开头
+S008,fae406483af55b22,negative_enriched,dev,news,766bd271313e0821,negative,yes,
+S009,d3f73beabb804f7e,negative_enriched,dev,news,692543e004b84530,negative,yes,
+S010,f7e44a1323f771c8,random,dev,news,d7f8496961cc254f,positive,yes,
+S011,6dae3fe68662f5c0,random,dev,news,1eb20c6f3f0115d9,neutral,no,前一半以上是署名、图片说明和赞助文章链接，正文开头在后面
+S012,9fea7dcc62c5062d,random,dev,news,ba48dc0bdae1413d,neutral,yes,
+S013,c4074ec38091a56a,random,dev,news,21f4bfef2a3ff642,positive,yes,
+S014,b6ca171ddec77eb3,random,dev,press_release,84663e43c00b7634,positive,yes,
+S015,fe540c3b5308e2ce,random,dev,news,f5f169d643d13c83,neutral,yes,
+S016,b736b03fabeda167,random,dev,news,fd39d9fc37773bc4,neutral,yes,讲企业基础设施准备不足，对 AI 本身无明显褒贬；导语夹有图片说明和署名
+S017,a8e593c954a3c924,random,dev,news,38e27fad3a1a2f6b,negative,no,以 According to Adams 开头且含小标题，人物未介绍，像正文中段
+S018,2712b000da26d39d,random,dev,news,3fea5e0954a295d7,positive,yes,
+S019,fe8cbb3a3cd79b7a,negative_enriched,dev,news,f80ab04faa5e753a,neutral,no,正负混合（被五角大楼标记风险但仍在用）；导语主要是作者简介和要点框
+S020,58720e658d13cc41,random,dev,news,69b9c3919aaef4f0,neutral,yes,
+S021,03432af519f806ad,random,dev,press_release,df0b687047dd707b,positive,yes,
+S022,1b305dcd908481bc,random,dev,news,3f371212a6d4b854,negative,yes,
+S023,eada4d8da1561aef,negative_enriched,dev,news,99bc02db614ad874,negative,yes,
+S024,f1ca71849ac5a793,random,dev,news,62c9c6a1767d72ae,positive,yes,
+S025,c67d7f85ed8649ec,random,dev,news,0010ddc05577557f,positive,yes,
+S026,fb9cfa5c776fb296,random,dev,press_release,ecdf7379f807f32d,positive,yes,
+S027,1a689f464866f8ea,random,dev,news,81c52694f1568eb5,neutral,no,导语是其他文章的摘要，与标题无关，只能按标题判断
+S028,9d5c5a4d51f14bb8,random,dev,news,8dbe84b551d2e296,neutral,no,大部分是副标题、署名、TL;DR，正文开头只在最后一句
+S029,361ddf71ba17e83d,negative_enriched,dev,news,0e8aa7f1fa466ab5,negative,yes,开头有图片说明，正文有重复
+S030,b5d2ee3eb6a6d224,random,dev,news,beb5f937fe7d121e,neutral,no,导语是律所简介，不是文章内容，按标题判断
+S031,f9e7f9eb69cff5df,random,dev,press_release,cf4588f523330294,positive,yes,
+S032,ea3921448682059c,random,dev,news,b705e0652268795b,negative,yes,
+S033,98ba15affdbfd383,random,dev,news,3c0ddad8d59c3cfb,negative,yes,夹有图片说明和署名，但正文开头完整
+S034,437cf9483466892b,random,dev,news,8e1a268a46afd8f0,neutral,no,主要是署名、股价组件和广告语
+S035,1416e7caaa9ac1d2,random,dev,news,fc681e3598b843d0,positive,no,以 he told Parliament 开头，人物未介绍，像第二段
+S036,710bbeec3aca8e03,negative_enriched,dev,news,056b3878d8877942,negative,yes,
+S037,b594561d8f12a007,random,dev,news,712e2be79732db5f,neutral,no,是文中某段的列表项，不是开头
+S038,1f75ebe4abf0eb78,negative_enriched,dev,news,a0421d9ae72ab977,positive,yes,开头带聚合站元信息
+S039,ab66cefcee1f8635,random,dev,news,70b9b61ff6398b07,negative,yes,
+S040,7affaddd3a805847,random,dev,news,81c259713c58f8a7,positive,yes,
+S041,46d8fead90b97166,random,dev,news,2f8c33ddb9705bef,neutral,yes,
+S042,07342883998f47ef,negative_enriched,dev,news,b35cbb6caf8e6317,neutral,no,警告的是不掌握 AI 的风险，对 AI 方向不清；导语大半是订阅框等页面元素
+S043,b59ba34186555bf2,random,dev,news,4c2d93970959faed,positive,yes,伊博语文本，大意是该 AI 产品获奖
+S044,a374b87ae9b69107,random,dev,news,e7c5f298db9b91c9,neutral,yes,
+S045,ef15b7eb5fcb4cef,negative_enriched,dev,news,4362f4ca5dda383a,negative,yes,
+S046,b561cd3bfad4ad2c,negative_enriched,dev,news,e92c901f98c71225,negative,yes,
+S047,e09a08d89d103a70,random,dev,news,9485b7b880f9a980,neutral,yes,
+S048,bb3393f79f8652a5,random,dev,press_release,316394be8b8b48fc,positive,yes,
+S049,e1c2fe175e33b01d,negative_enriched,dev,press_release,0e881211a9cbf153,positive,yes,
+S050,75db614db7362295,random,dev,news,d142db8ddf78e0e6,positive,yes,
+S051,a9e7a513e0db2d33,random,dev,news,1622b2c8f37f61ba,neutral,yes,对 Anthropic 正负混合：被总统禁用，但机构仍在测试其模型
+S052,9626af2f42d2fba1,random,dev,news,870ad579d6692da8,negative,yes,
+S053,295236bd870cafcc,negative_enriched,dev,press_release,33c5f9de8179de53,positive,yes,
+S054,6a84dcbbfd0c29fd,random,dev,news,12ac464a1d2abf54,positive,yes,开头是图片说明，后面是正文开头
+S055,c8b74feb4fd04bf1,random,dev,news,6325eec80772be71,positive,yes,
+S056,2d84a377ae6c3811,random,dev,news,1c3660ddbd370a62,negative,yes,
+S057,3c5a3a2cd0e3a37f,negative_enriched,dev,news,50b468efbc4e2dd9,positive,yes,开头有日期标签和重复标题
+S058,f9b1b3fea2e2a7bb,random,dev,news,7f1c0cc77c535ff4,positive,yes,
+S059,5aa80dcd0f7ef01f,random,dev,news,173c3433f64a9cd1,positive,no,以研究员引语开头，'the new tool' 指代前文，像正文中段
+S060,def6934dc5684092,negative_enriched,dev,news,42f97eae49acccf1,neutral,yes,
+S061,e6dbecf2f7229d89,random,dev,press_release,78508af498cb5d41,positive,yes,
+S062,bb09c1471b1b276f,random,dev,press_release,1ca9952a63bfbcb5,positive,yes,
+S063,984c537f9d7fb6da,random,dev,news,9dca72001a4f5e91,negative,yes,
+S064,b58d76f098e5a87b,random,dev,news,ddbdda9c679086b4,neutral,yes,对 DeepSeek 利好、对美国 AI 公司不利，正负混合；导语前有引语/署名
+S065,18cc0e5a266d5369,random,dev,news,273526f09332b6e2,neutral,yes,
+S066,feb0506d1ba642f5,random,dev,news,a79d2efa7f69685a,positive,yes,
+S067,448d89dbda1fe3df,negative_enriched,dev,news,084a4cd5606a18f6,neutral,yes,开头是要点框和推广链接
+S068,088239170d58d081,random,dev,news,8343fa9fd7896e74,neutral,yes,
+S069,65f8f62bbd49dc48,random,dev,news,e7f8b2626e2ef812,negative,yes,
+S070,38977e1a9a422a3a,negative_enriched,dev,news,92358b59e22d8f69,neutral,no,导语是律所简介，不是文章内容，按标题判断
+S071,1523df1b0cd1374b,random,dev,news,d2c2f0a1a4cdf845,neutral,no,大部分是副标题、署名、TL;DR，正文开头只在最后
+S072,c2b39ef0cab0a441,random,dev,news,524cb58b6adb4aed,neutral,yes,多条新闻合集，正负混合
+S073,01707410544bd2bf,random,dev,news,108646daf26fd120,neutral,yes,趣闻报道，对 AI 褒贬不明显
+S074,2f6e189d3335947e,random,dev,news,cc6086fa98f9142b,positive,yes,
+S075,23388af5f664faff,random,dev,news,05079ade07eb1a0e,positive,yes,
+S076,132a59407341a1ca,random,dev,news,fc4358bc4e66cdd5,positive,yes,
+S077,2fe35d1b17cf4823,random,dev,news,70ecd60670ecbbd9,positive,yes,
+S078,fcdaa6e34ded5310,random,dev,news,0f4ba95d709223bc,neutral,yes,
+S079,cc08c596ed5ed95f,random,dev,press_release,64d2bbe167432a89,neutral,yes,董事任命新闻，AI 只是背景之一，接近 off_topic
+S080,ce865eea9fb8dc66,random,dev,news,491b382f9141a74a,positive,yes,
+S081,bd7ce6ef43164e59,random,dev,news,74198c36cb0e76c6,neutral,yes,
+S082,2380969e744da219,random,dev,news,91c748d70b72ea20,neutral,yes,
+S083,bcb4f58ce83e8b13,random,dev,news,0edb93833c886496,positive,yes,
+S084,3fbdb8031855a757,random,dev,news,3b0b0fb27dd40eac,negative,yes,诉讼报道，内容是 OpenAI 的反驳
+S085,8c15588930ba737e,random,dev,press_release,b611bbde2ccb5e61,neutral,yes,
+S086,5cf00309d19819c1,random,dev,press_release,a36357040b40db77,positive,yes,
+S087,64f91b8376efd87d,random,dev,news,97a8020bb0c9c5c7,positive,yes,
+S088,1aea487db7782fac,negative_enriched,dev,news,7ab06f1c575b1558,neutral,yes,
+S089,38a186127c7723e2,negative_enriched,dev,news,a34ae55abd706935,positive,yes,开头有重复署名和图片说明
+S090,0ec1129859d84b36,random,dev,news,014b1a0fbd98f71c,negative,yes,
+S091,cfe326f7001b6502,random,dev,news,151bd73ecda8663d,neutral,yes,
+S092,365efeed5e2de04e,random,dev,press_release,ace189e36f01d273,off_topic,yes,基金分红公告，AI 只是基金名称；导语开头有导航残留
+S093,11393fd3df91c238,random,dev,news,70ef93ba1771c380,neutral,yes,成立协会应对 AI，既有担忧也提和谐利用
+S094,e4599a952ccb0efe,random,dev,news,67c9d4eb0792695f,negative,no,以 'The moves' 开头指代前文，像第二段
+S095,a0ea2d454f35aed6,random,dev,news,8403f1dd2c0197be,positive,yes,
+S096,29d753cb2b7d7b43,random,test,news,a85a58ba12316272,positive,yes,
+S097,4c96e9e3eb6442b2,negative_enriched,dev,news,aa5264ac3e75b1ef,neutral,no,导语是媒体的捐助呼吁，不是文章内容，按标题判断
+S098,b899ef7f1be2e68b,negative_enriched,dev,news,317dbb041868cbb2,neutral,no,反对暂停开发但承认威胁，方向不清；第一句是另一篇文章摘要
+S099,ee701ac4b3da4bab,negative_enriched,dev,news,5051811055c52eeb,negative,yes,
+S100,3302de6ff46c04b9,random,test,news,7c9f342a0ac84b50,off_topic,no,活动报名页，不是文章
+S101,6e076275ed5eebc2,random,test,news,195261a403d0b312,neutral,yes,
+S102,df7db17c8a334450,random,test,news,0965b4d7f4e39cc8,neutral,yes,
+S103,787e2b5f6fc444e9,negative_enriched,dev,news,7475755bd1107883,neutral,yes,
+S104,8bb41b64da04ea68,random,test,news,18077f68ef842b29,negative,yes,
+S105,3ac71f6b5431fcd7,negative_enriched,dev,news,72bdfbdb445b28a6,negative,no,主要是署名、书签按钮、图片说明和媒体捐助呼吁
+S106,e9017c5a3cb940f6,random,test,news,b86aba245483d2fd,neutral,yes,
+S107,68e1c3b2b1a77c7e,negative_enriched,test,news,4703d64fac9f5336,neutral,yes,多条新闻合集，正负混合；夹有 newsletter 说明
+S108,1d3724bd6f648c5a,negative_enriched,test,news,7d30c9848ea31fa7,positive,yes,
+S109,27fd3647853dfd55,random,test,news,5091d295c77f3aab,positive,yes,
+S110,134aa6ea83dab540,random,test,press_release,aa908e3788f1eaa6,positive,yes,
+S111,f6e21577486bdedb,random,test,press_release,8e1ee5f65a34538c,positive,yes,
+S112,07b5966ec8084f3b,random,test,news,577ac571d7bfea5f,neutral,yes,招聘趋势报告，AI 只是几个主题之一
+S113,a19d781396e81a13,random,test,news,dad0a634a385a76b,positive,yes,
+S114,c92c9c6730101e78,negative_enriched,test,news,7464dfed2952ac6c,neutral,yes,
+S115,57284ffcffe0a5ce,random,test,news,4d062c47a3d0429e,off_topic,yes,加密代币行情，AI 只是代币名称
+S116,fb12d4e30c43935a,random,test,news,8a3c5139f05fc219,negative,yes,
+S117,799424721d90d3df,random,test,news,32849b0ae2cb6f03,positive,yes,
+S118,4dfcc8285c6f9925,random,test,news,13b54f78a3746bb5,positive,yes,
+S119,ed580b5748641e34,random,test,news,19708295062fe7ef,neutral,yes,
+S120,73baf5072cd0654f,random,test,news,fbef3da70806545d,neutral,yes,
+S121,8147782b8b931bdd,random,test,news,d24a528c6000b858,negative,yes,Gates 本人看好 AI，但文章把 AI 写成精英控制工具，语气负面
+S122,5a6219ab96a4d7f4,negative_enriched,test,news,ea0e88d1f730f9bb,neutral,yes,
+S123,d9908ef01cb20a7f,negative_enriched,test,news,bbf46af20f3683f0,off_topic,no,盘后异动股列表，AI 只出现在个股名；导语主要是菜单
+S124,a97fb062339cca18,random,test,news,74204811660a5f5e,negative,yes,
+S125,40898355384755b3,random,test,news,e407c1ee36fb58e8,neutral,no,导语是律所简介，不是文章内容，按标题判断
+S126,c9bb480b24c77a33,random,test,news,6c42cd56212ca125,off_topic,no,产品文档页，不是文章
+S127,58e1b31a713de3b6,random,test,news,de292e088c8024f4,positive,yes,
+S128,103282ed9245d611,random,test,press_release,2ba0ccc4ff748247,positive,yes,
+S129,528a5056fc1ddcca,random,test,press_release,11ca039f5894283d,positive,yes,
+S130,d238854d69a2553c,random,test,news,8d6b3d9ad518495e,neutral,yes,
+S131,dd51c2b4bf058f27,random,test,news,066fd395d1d945c9,positive,yes,
+S132,1d44f212be7a8663,random,test,news,b14ef2a451dbcb1b,positive,yes,
+S133,66437c035f66ddba,random,test,news,dc32e8c4a2a193d8,neutral,yes,开头有日期和图片说明，正文第一句有重复
+S134,9ea68775525a1f73,random,test,news,cd15a6030e989828,negative,yes,夹有署名和相关标题按钮，但正文开头完整
+S135,8d47cc801646c89b,random,test,news,a2b860685060a208,neutral,yes,
+S136,51ce39d46e9664a2,random,test,news,5ae368d3cef4dc2e,neutral,yes,
+S137,6f3ece42bfbaff7f,negative_enriched,test,news,5660f61b24545816,negative,yes,
+S138,a96ed03a7e0b11ac,random,test,news,b2eced81a7075d7a,positive,yes,
+S139,2af0289906e6f4c7,negative_enriched,test,news,b2b05b9114e29373,negative,yes,
+S140,0e48c94bde095d28,random,test,news,069cfa11e2d8c8c5,positive,yes,
+S141,f350cf3af5b35720,random,test,news,fc82cd97c4e570a3,negative,yes,
+S142,422bf67da873d498,negative_enriched,test,press_release,8a8974d980d1f832,negative,yes,
+S143,c2be17e83b061f1d,negative_enriched,test,news,a93087096b6b8e2a,negative,yes,
+S144,91b81886d9f4c7ee,random,test,news,137fd9903875cfc7,neutral,yes,
+S145,0809266bb98b3480,random,test,news,3df94b416435fef4,neutral,no,以小标题加 'The model noted' 开头，指代前文，像中段
+S146,dc3dcbd65d190c99,random,test,news,142a75238bcd5b78,neutral,yes,
+S147,83c66af24aecfb80,negative_enriched,test,press_release,577485474021c3ed,positive,yes,
+S148,0bce294630558db7,random,test,news,8585fb82021753f2,neutral,yes,
+S149,9adf4086df724c6c,random,test,news,14fbe2aa92dfb952,neutral,yes,法律分析，涉及 AI 夸大宣传，偏负面但以解释为主
+S150,15095a0747e80549,random,test,news,1e855492344a2248,neutral,yes,
+S151,5a2d57127ef86726,random,test,news,e3d9a94f14a3dbab,neutral,yes,揭示黑客滥用 ChatGPT，但也写 OpenAI 成功阻止，正负混合
+S152,f55ba06e2204f5d6,random,test,news,6dff1e1bcc1920fa,off_topic,no,产品营销页，不是文章
+S153,8576a26ac8c74e3f,random,test,news,1f0bb673f2fab275,neutral,no,导语全是评论区和订阅框，按标题判断
+S154,543384b875ba27fe,random,test,news,7d44f24bb7baf9d0,positive,yes,
+S155,95ae63c9d00be2ee,random,test,news,d8eabe561a94d757,negative,yes,
+S156,8a632856ba3f4afe,random,test,press_release,b44f7057c8d8accb,positive,yes,
+S157,e5e009180329f0ed,random,test,news,46f09b07741a019b,positive,no,全是要点框，没有正文开头
+S158,02c72c69d11a19e4,random,test,news,5836b4badfcea891,neutral,yes,
+S159,5707eeb630c1d4b3,random,test,news,ac5f7012c526e67f,neutral,yes,
+S160,bb548e55b0cb3cd7,random,test,news,cdb6d11f9dd7de7d,off_topic,no,讲狗选主人的实验，AI 只是引子；导语是注册/cookie 提示
+S161,1eb8c44895e3b51d,negative_enriched,test,news,70ae9c31908b2ae3,negative,no,标题后只有一句摘要，其余是署名、订阅和捐助呼吁
+S162,183f1892da96b7ee,negative_enriched,test,news,82c8680d1dc0d69d,neutral,yes,标题同时写强大和带来风险，正负混合
+S163,9c74ab8c4ac58a6c,random,test,news,c58181ab5766732b,positive,yes,
+S164,70ce0a731d4853a4,random,test,news,7ccba6e03087ed16,positive,yes,
+S165,1598f7f557a2f79d,random,test,news,e29d0ac55e6d9027,negative,no,'By August' 且 'it said' 指代前文，像中段
+S166,06b5481308e685a0,negative_enriched,test,news,35148d6000e5cc07,neutral,no,导语是几篇相关文章的片段拼接
+S167,f1a6b30c79a80cda,negative_enriched,test,news,d158cf6922608f58,neutral,yes,
+S168,a19797c6ba4032ab,negative_enriched,test,news,20076a2bafcafa34,positive,yes,
+S169,7ac6d1985b3632a6,random,test,news,1657d46a8cd17fb5,neutral,yes,股价小跌但营收增长、评级不一，正负混合
+S170,57dca5661e1175fc,random,test,news,787a22c1035df602,positive,yes,
+S171,3279b5d376e9d88c,negative_enriched,test,news,8b8a80a77476edf0,neutral,yes,
+S172,651b656f52fb8e5d,random,test,news,91c4133cda3546a3,positive,yes,
+S173,0651d6347a0ed05a,random,test,press_release,e1d7f0ba3248b508,positive,yes,
+S174,afab81a89e694ef4,random,test,news,09ce1a2a8eb559ba,negative,yes,
+S175,a971f4ada85dae2f,negative_enriched,test,news,a3aa0d896f59c16e,neutral,no,导语与 AI 无关，是摘要、署名和捐助呼吁，按标题判断
+S176,0cc7e62d4708b75f,random,test,news,ee268df6abc81118,neutral,yes,
+S177,feb0016db93af553,random,test,news,1025cdadd2be88ee,positive,yes,
+S178,e21e984812a27e89,negative_enriched,test,news,288498894f69832a,neutral,yes,开头有署名和图片说明
+S179,10a36ca0f6236df2,random,test,news,df4898562e3ed146,off_topic,no,公司产品页，不是文章
+S180,a8051b2a071761a1,random,test,news,7d7740777f9ade63,positive,yes,
+S181,42dff260c52f539d,random,test,news,0bc31afae477e3e3,positive,yes,
+S182,3f45f9dacb8c0a47,random,test,news,20760fe5b9eb9b8b,neutral,yes,
+S183,318b174015714d89,negative_enriched,test,news,b576206aed75ebff,neutral,yes,批评 AI 末日论者的评论，对 AI 偏支持但不是利好新闻
+S184,e36244d9445b94e5,random,test,news,65d02338d988c041,neutral,yes,
+S185,ce20ff620293f829,random,test,press_release,457720bccef49569,positive,yes,
+S186,883904c64f46f64f,random,test,news,5746abcc256f61cb,neutral,yes,军方宣称用 AI 提高打击精度，倾向不明
+S187,5fe210729195dd2e,random,test,press_release,4e3dc3feb6518b5f,positive,yes,
+S188,0fb4d04f5dd5d733,random,test,news,3a8b65a6beb9b5c9,negative,yes,
+S189,8a47da6cf8131b7c,negative_enriched,test,news,549b5c6d419c8055,negative,yes,
+S190,bcad7af9e20c1e72,random,test,news,db4c9d39f9650c0e,negative,yes,
+S191,3e6d2b29b52efb6d,random,test,news,968deac67968de04,off_topic,no,产品对比页，不是文章
+S192,3cef6ca648b2ff6e,random,test,news,91e79db3703a428b,negative,no,像要点摘要，不太像正文开头（不确定）
+S193,0a303e6638755a61,random,test,news,7bc1bfed4038624a,negative,yes,
+S194,bb4ea992c9125052,random,test,news,ac15159d8ebb2354,off_topic,yes,AI 171 是印航航班，与人工智能无关
+S195,56b3d02e3c401d49,random,test,news,5bfecb40012d20b8,positive,yes,
+S196,43b349527b9231b5,negative_enriched,test,press_release,bc423649dc8da24e,neutral,yes,标题写快速采用但有风险，正负混合
+S197,c0b74f23fb74b5fd,random,test,news,3556609146b82e5c,off_topic,yes,耳机促销，ChatGPT 只是顺带一个功能
+S198,99e68a6217bf7ce2,random,test,news,50537c7ff157ad20,negative,yes,
+S199,a54469e3bc9c40ed,random,test,news,2f8adf7ad963074a,neutral,yes,
+S200,3a30a1b71b60acc3,random,test,news,c0cd046e498cd359,neutral,no,导语是不相关的拼凑文本，按标题判断
+S201,dfbe80cd71e81ead,negative_enriched,test,news,ecb074ddc8a0d44f,positive,yes,
+S202,1bde9eb25bbc7b2b,random,test,news,61b36c1b4bf9bc1a,positive,yes,开头有面包屑导航和重复标题
+S203,8c4afced01e9692e,random,test,news,f0b9e9332e316ee0,positive,yes,
+S204,2318868170709b65,negative_enriched,test,press_release,a31ffd12512e3f02,positive,yes,
+S205,a251365eddbdbcd4,random,test,news,25ab63dd42fc14dc,positive,yes,
+S206,cc180bd5260a5abd,random,test,news,8901cac1be3de528,positive,yes,
+S207,2dec5afbb083bd64,random,test,news,c1f98bacb9e27592,neutral,yes,发布新品但被写成追赶、有尴尬错误，正负混合
+S208,e160593159ff4c62,random,test,news,fe060e3a2a15d689,positive,yes,
+S209,b628e54fecaf7805,random,test,news,4bf5fd3d9c097808,positive,yes,
+S210,4d2ae45d301ff211,random,test,news,a56b9638e0071f3b,neutral,yes,导语约一半是图片说明、广告和订阅框，正文开头完整在后半
+S211,3dcf023bc2f77c4f,random,test,press_release,b14b67b39ebbc735,positive,yes,
+S212,277b51d90e9e6938,random,test,news,b290b4b82b46d823,negative,yes,
+S213,e7901a31f6fde36d,random,test,news,162b6a4c75542058,positive,yes,很短，像视频简介
+S214,9a00f842d6307dbe,random,test,news,5c5c2c8d0c7ea861,neutral,yes,
+S215,72dfb846f054b476,random,test,press_release,ea72974d3ce53f99,positive,yes,
+S216,93c67dfc5960a46d,random,test,news,9f538fada3fcb87e,positive,yes,
+S217,da2839e667d08e50,random,test,news,41c85f918e0f9396,neutral,yes,
+S218,5a3749ec1965fd14,negative_enriched,test,news,357436dfe1f115b7,negative,yes,
+S219,dad1f37fb255a2ab,random,test,news,5fe21ee674f6c767,negative,yes,
+S220,8075d8d4ea0d187b,negative_enriched,test,news,930ea9fcbde6d2e9,negative,no,'the non-profit' 'the university' 指代前文，像第二段（不确定）
+S221,d39a7d65bece6dbc,negative_enriched,test,news,37bce6df880604aa,negative,yes,开头有一句被截断的重复
+S222,0dc900de27c7ed6a,random,test,news,4d4c734926ff8121,neutral,yes,
+S223,cc786f0a8dbac7c2,random,test,news,b337295a152658c7,neutral,yes,
+S224,b83c3882ba7b7b63,random,test,news,57d1c5e8877bae80,neutral,yes,
+S225,69c9e83cffd3c25c,random,test,news,ed6aeb38de14d8ef,positive,yes,
+S226,65ac97c90106f2e8,random,test,news,2f0f0cf049dfdf70,positive,yes,
+S227,3d6791ef6776bd66,negative_enriched,test,news,2cdd6015036f5ce5,negative,yes,
+S228,2f12c1d7338ef23b,negative_enriched,test,news,ce5bc8d072984e19,neutral,yes,
+S229,d90ac7642b19a1e8,random,test,news,c582902e6bc5075b,negative,yes,第一句像错位的摘要，后面是正文开头
+S230,4bc96fa9972e23e1,negative_enriched,test,news,a2fee6f9187d2c34,negative,yes,
+S231,d5c46e214f85a482,random,test,news,33e4738e19594a4a,off_topic,yes,加密代币行情，AI 只是代币名称
+S232,660bd0446c40b95a,negative_enriched,test,news,51831adb28e590f7,negative,no,以 '.It marked' 开头承接前文，含小标题，是正文中段
+S233,c0748bc1877a6a1c,random,test,news,d50e832cf9ca1e71,negative,yes,开头有署名和图片说明
+S234,2db949268a572eab,random,test,news,f237582803d6af52,positive,yes,开头有残缺片段和标签
+S235,9a987ff491200329,random,test,news,bc275eb0f19ae5cc,off_topic,yes,持仓变动自动稿，AI 只是 ETF 名称
+S236,25e5af474facbd28,negative_enriched,test,news,3602ff97de595ca5,negative,yes,
+S237,f70742cf5e7d9698,negative_enriched,test,press_release,a5a222f5cf8d42bf,positive,yes,
+S238,9bcca0e9e8e42228,random,test,news,584253f0cc41cd8b,negative,no,"'Imagine, though' 承接前文，像中段"
+S239,19209eecdfb9d203,random,test,news,7635196bd81e03f8,positive,yes,
+S240,8ac322f3627a8bc3,random,test,news,eed32239553ea71f,positive,yes,
+S241,3b01b9a4e9dcbd40,negative_enriched,test,news,7a5cf3f95fa38d6d,negative,yes,
+S242,513049bcffbc7c74,random,test,news,ebe18fb5d14f76ea,neutral,no,导语是网站简介，按标题判断
+S243,90b345a168f5047f,random,test,news,1739e509e59781f6,positive,no,摘要后面是重复署名和投资免责声明，没有正文开头
+S244,69d12cc9e8508614,random,test,news,c378b2cc6eafb7bb,neutral,yes,
+S245,f56d2e22f75237cf,random,test,news,ebfb2ef80f13ec35,negative,no,以 'But this could' 开头承接前文，像中段
+S246,e369c1bb3678308a,random,test,news,98737d2b554ddf88,neutral,yes,
+S247,22be89cf42f6f6e1,negative_enriched,test,press_release,7b29d9610d9ebe1b,neutral,yes,
+S248,e0b9a1f38ec7ccec,random,test,news,022e34648c4ac58b,positive,yes,哈萨克语标题，正文英文
+S249,6cdee98d0be50af6,random,test,news,e697d86059ed13e2,positive,yes,
+S250,73a7873220ed36e3,negative_enriched,test,news,9d880a965e2edc3b,negative,yes,开头有署名、日期和图片说明
+S251,0626ea151aee48d6,random,test,news,2fee9a533762be9d,negative,yes,
+S252,42773cfa0159836b,random,test,news,b682a294c58ae91e,positive,yes,
+S253,ed8bc6208acf3979,random,test,news,a16401508182d9e2,neutral,no,只有 What you need to know 要点框，没有正文开头
+S254,03545b6b0591cdab,random,test,news,963f6f802b13b2ab,neutral,yes,第一句是活动推广语
+S255,0268264fdae7f890,random,test,press_release,5a019fefbd477d2f,positive,yes,
+S256,6f64cbfe70c689cf,random,test,news,9fa9626e00c6c68f,neutral,yes,
+S257,684bc94449f389f4,negative_enriched,test,news,abe03befbe12cbfb,neutral,yes,裁员（负面）同时加招 AI 人才，正负混合
+S258,d60896eca680567f,random,test,news,9990725c0d3498d0,positive,yes,
+S259,482a6b71844a4d5a,random,test,news,f0f7e699e6198649,neutral,yes,
+S260,2f31b3715e0b4c28,random,test,news,a66cf898c8a45441,positive,no,全是署名、分享按钮和 newsletter 说明
+S261,9a129d6747cabb6b,random,test,news,0add42107305e7b1,positive,yes,
+S262,ac8214f35f2534ae,negative_enriched,test,news,930d06f6b05d5816,negative,yes,
+S263,14f3cf64f525bb14,random,test,news,ad07c8082a7f31d6,neutral,no,大部分是署名、分享按钮和相关视频说明，正文开头只在最后一句
+S264,06eb85eada3fe265,random,test,news,076e4f210062fe18,neutral,yes,对智谱 AI 正负混合：被美国拉黑，但被 OpenAI 称有显著进展
+S265,50db93fb1e86a88e,random,test,press_release,f49f221935cc983f,positive,yes,
+S266,44d9a3b09a265edd,negative_enriched,test,news,8fa3b11206dfa188,neutral,yes,
+S267,6c2da7d5d565d20b,negative_enriched,test,news,9d746251edfa5b71,negative,yes,
+S268,7cf5786cb9dcfee1,random,test,press_release,f6ae5dc668549dbd,positive,no,没有新闻稿日期行，句子之间跳跃，像正文中段（不确定）
+S269,51057c37a122ec0f,negative_enriched,test,news,e76750a8bb19d828,positive,no,以引语残句和 Advertisement 开头，像正文中段
+S270,62c14a594c5a257e,random,test,press_release,02a5c90de314fd42,positive,yes,
+S271,0894229e25e9489a,negative_enriched,test,news,cdc357c8690d34a6,neutral,yes,
+S272,d1ab2a140511e852,random,test,news,27631ccfaa6bc205,positive,yes,
+S273,87c8e230a8f4d8ba,negative_enriched,test,news,ad9f90f0c21935d4,neutral,no,导语是相关文章列表
+S274,61a7a987e3c0797f,random,test,news,5b84b90d9090c647,neutral,no,大部分是标题残片、署名、标签和图片说明
+S275,b25621ee45e8226a,random,test,press_release,f2aacd4c5da1db40,positive,yes,
+S276,79e6ab6dcbba8d09,random,test,news,e5dc1f85344b1a44,neutral,yes,
+S277,c5ae1b371db22011,random,test,news,b368730f34578c30,negative,no,摘要后直接接 'Wednesday's cuts follow'，缺少交代裁员事实的第一段（不确定）
+S278,629a82c7e85373c4,random,test,news,a82dfa7e346b00b7,neutral,no,退休计划（负面）与 AI 野心（正面）混合；导语全是要点式摘要
+S279,5e5e394da8f3c444,random,test,press_release,821bbdfdb36f7c5a,positive,yes,
+S280,697680bf506904a6,random,test,news,1066787f853bd788,positive,yes,
+S281,fb3f188647d03306,negative_enriched,test,news,b9820e11b114bf6d,neutral,yes,阻止州级监管对 AI 行业有利，但属政策报道，倾向不明；导语约一半是署名和图片说明
+S282,89f37395c427ab08,random,test,news,5b02ac195f34f60d,neutral,yes,既写爆红又写立法者关注，正负混合
+S283,c161b7df7d489da8,random,test,news,805cec2119385b81,neutral,yes,
+S284,8a24a7a11e1503ec,random,test,news,89a73ca196f1ed92,neutral,yes,引用 AI 泡沫论，作者立场未明
+S285,616dba5f09b0a2d0,random,test,news,31c5c4cb9fe1c571,negative,yes,
+S286,b021cb79d7c326e4,random,test,news,842df8a335530e42,neutral,no,摘要后是订阅广告，接着是 'The companies' 承接段，缺少第一段
+S287,e40a624fa5b4dc79,random,test,news,2008a2cadba6dcbf,positive,yes,
+S288,e725da44f5c2580b,negative_enriched,test,news,c19b472ac4e7b39f,negative,yes,
+S289,905c6dd185fe4bfd,negative_enriched,test,news,68869e47419c86d2,negative,yes,
+S290,9ccabbfef65b9879,random,test,news,fa27ac0823174b75,positive,yes,
+S291,1798c3f00659dd8d,random,test,news,56368c4c1f64418a,neutral,yes,
+S292,afc737e81c66f93e,random,test,news,df6a77e7432a1c55,negative,yes,
+S293,beeab570abf3fdbe,negative_enriched,test,news,12f529d713fc6a96,off_topic,no,产品页，不是文章
+S294,a05aa08a690ccf1d,random,test,news,25ec3ac659723a19,positive,yes,
+S295,03d4c67b47876464,random,test,news,f2b3671817aca5da,positive,yes,
+S296,7015e5d582ca00bc,negative_enriched,test,news,f8e7b117b440c221,positive,yes,开头有一句错位摘要和图片说明
+S297,96126aed2248d4df,random,test,news,20617dff48be531f,off_topic,no,加密货币预售推广；导语是网站简介
+S298,58567eab64c19bf5,random,test,news,a03fb09cff8e2ba7,positive,yes,
+S299,99e4e3798362f29b,random,test,news,ee096560a2106b75,neutral,no,缺少交代新闻事实的第一段，像从第二段开始（不确定）
+S300,d9f5bc0ab7a90e89,random,test,press_release,49e862ae881a8777,positive,yes,

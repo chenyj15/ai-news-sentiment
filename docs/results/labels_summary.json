@@ -1,0 +1,38 @@
+{
+  "about AI (keyword filter precision), random sample": {
+    "k": 217,
+    "n": 230
+  },
+  "lead is the real opening (new extractor), random sample": {
+    "k": 192,
+    "n": 230
+  },
+  "lead is the real opening (new extractor), news": {
+    "k": 165,
+    "n": 202
+  },
+  "lead is the real opening (new extractor), press releases": {
+    "k": 27,
+    "n": 28
+  },
+  "lead is the real opening (original method)": {
+    "k": 5,
+    "n": 50
+  },
+  "positive": {
+    "k": 98,
+    "n": 230
+  },
+  "neutral": {
+    "k": 83,
+    "n": 230
+  },
+  "negative": {
+    "k": 36,
+    "n": 230
+  },
+  "off_topic": {
+    "k": 13,
+    "n": 230
+  }
+}
